@@ -1,1 +1,2 @@
-s
+After getting an initial idea, I then started creating a node map. I decided on two different spawn areas (one for each team) and then planned out where the capture points would be. I discovered through playing other games that the battle areas would naturally form in the tight corridors and the surrounding areas of the capture points. Because of this discovery, I placed my battle areas where I thought they would most likely happen. I also created sniper point at the mine entrance as I thought logically that is where most players would sit and snipe others as it has a large height advantage. 
+<img width="605" height="481" alt="image" src="https://github.com/user-attachments/assets/0fc596f2-513d-4edd-83fc-fc4d8b682055" />
