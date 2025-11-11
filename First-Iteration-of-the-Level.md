@@ -1,0 +1,2 @@
+<img width="2105" height="760" alt="HighresScreenshot00000" src="https://github.com/user-attachments/assets/5fa70061-4b36-49ca-a6fa-3a4067957cd7" />
+When making the level, I tried to follow the drawn out level map as best as I could. However, there were some issues when trying to follow the map. For example, for the two-storey spawn points, I discovered they turned into easy sniper posts. For that reason, I added trees and more buildings in the way to decrease the advantage of sniping. 
